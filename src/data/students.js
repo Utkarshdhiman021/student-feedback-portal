@@ -1,0 +1,32 @@
+export const students = [
+  {
+    id: 1,
+    name: "Aman Sharma",
+    roll: "CSE001",
+    department: "Computer Science",
+    semester: "6",
+    section: "A",
+    email: "aman@gmail.com",
+    status: "Active",
+  },
+  {
+    id: 2,
+    name: "Priya Verma",
+    roll: "CSE002",
+    department: "Computer Science",
+    semester: "6",
+    section: "A",
+    email: "priya@gmail.com",
+    status: "Active",
+  },
+  {
+    id: 3,
+    name: "Rahul Singh",
+    roll: "IT014",
+    department: "Information Technology",
+    semester: "4",
+    section: "B",
+    email: "rahul@gmail.com",
+    status: "Inactive",
+  },
+];
